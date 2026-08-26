@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Nav_drawer</string>
+    <string name="opem_drawer">Open Navigation drawer</string>
+    <string name="close_drawer">Close Navigation drawer</string>"
+</resources>
